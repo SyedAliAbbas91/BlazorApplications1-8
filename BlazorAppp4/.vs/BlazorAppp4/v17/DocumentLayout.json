@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorAppp4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA486A4D-3A2A-4C21-BEAE-03A100FC8BED}|BlazorAppp4\\BlazorAppp4.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorappp4\\blazorappp4\\components\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BA486A4D-3A2A-4C21-BEAE-03A100FC8BED}|BlazorAppp4\\BlazorAppp4.csproj|solutionrelative:blazorappp4\\components\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorAppp4\\BlazorAppp4\\Components\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "BlazorAppp4\\Components\\Pages\\Counter.razor",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorAppp4\\BlazorAppp4\\Components\\Pages\\Counter.razor",
+              "RelativeToolTip": "BlazorAppp4\\Components\\Pages\\Counter.razor",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAowM8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-03T18:16:43.31Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

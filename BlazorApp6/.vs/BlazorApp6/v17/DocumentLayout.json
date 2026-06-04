@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{602908DC-F054-48DD-AC36-A6AA6DA49CF8}|BlazorApp6\\BlazorApp6.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp6\\blazorapp6\\components\\pages\\notificationsettings.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602908DC-F054-48DD-AC36-A6AA6DA49CF8}|BlazorApp6\\BlazorApp6.csproj|solutionrelative:blazorapp6\\components\\pages\\notificationsettings.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602908DC-F054-48DD-AC36-A6AA6DA49CF8}|BlazorApp6\\BlazorApp6.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp6\\blazorapp6\\service\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{602908DC-F054-48DD-AC36-A6AA6DA49CF8}|BlazorApp6\\BlazorApp6.csproj|solutionrelative:blazorapp6\\service\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602908DC-F054-48DD-AC36-A6AA6DA49CF8}|BlazorApp6\\BlazorApp6.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp6\\blazorapp6\\components\\pages\\notificationdisplay.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602908DC-F054-48DD-AC36-A6AA6DA49CF8}|BlazorApp6\\BlazorApp6.csproj|solutionrelative:blazorapp6\\components\\pages\\notificationdisplay.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602908DC-F054-48DD-AC36-A6AA6DA49CF8}|BlazorApp6\\BlazorApp6.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp6\\blazorapp6\\service\\notificationconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{602908DC-F054-48DD-AC36-A6AA6DA49CF8}|BlazorApp6\\BlazorApp6.csproj|solutionrelative:blazorapp6\\service\\notificationconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602908DC-F054-48DD-AC36-A6AA6DA49CF8}|BlazorApp6\\BlazorApp6.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp6\\blazorapp6\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{602908DC-F054-48DD-AC36-A6AA6DA49CF8}|BlazorApp6\\BlazorApp6.csproj|solutionrelative:blazorapp6\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602908DC-F054-48DD-AC36-A6AA6DA49CF8}|BlazorApp6\\BlazorApp6.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp6\\blazorapp6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{602908DC-F054-48DD-AC36-A6AA6DA49CF8}|BlazorApp6\\BlazorApp6.csproj|solutionrelative:blazorapp6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602908DC-F054-48DD-AC36-A6AA6DA49CF8}|BlazorApp6\\BlazorApp6.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp6\\blazorapp6\\blazorapp6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{602908DC-F054-48DD-AC36-A6AA6DA49CF8}|BlazorApp6\\BlazorApp6.csproj|solutionrelative:blazorapp6\\blazorapp6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 201,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp6\\BlazorApp6\\Program.cs",
+              "RelativeDocumentMoniker": "BlazorApp6\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp6\\BlazorApp6\\Program.cs",
+              "RelativeToolTip": "BlazorApp6\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:55:54.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NotificationConfig.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp6\\BlazorApp6\\Service\\NotificationConfig.cs",
+              "RelativeDocumentMoniker": "BlazorApp6\\Service\\NotificationConfig.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp6\\BlazorApp6\\Service\\NotificationConfig.cs",
+              "RelativeToolTip": "BlazorApp6\\Service\\NotificationConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:55:31.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp6\\BlazorApp6\\Service\\NotificationService.cs",
+              "RelativeDocumentMoniker": "BlazorApp6\\Service\\NotificationService.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp6\\BlazorApp6\\Service\\NotificationService.cs",
+              "RelativeToolTip": "BlazorApp6\\Service\\NotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:53:33.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BlazorApp6.csproj",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp6\\BlazorApp6\\BlazorApp6.csproj",
+              "RelativeDocumentMoniker": "BlazorApp6\\BlazorApp6.csproj",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp6\\BlazorApp6\\BlazorApp6.csproj",
+              "RelativeToolTip": "BlazorApp6\\BlazorApp6.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-03T18:52:57.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp6\\BlazorApp6\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "BlazorApp6\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp6\\BlazorApp6\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "BlazorApp6\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAIEAAAAA1uoDlZ8ZwN0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-03T18:48:05.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotificationDisplay.razor",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp6\\BlazorApp6\\Components\\Pages\\NotificationDisplay.razor",
+              "RelativeDocumentMoniker": "BlazorApp6\\Components\\Pages\\NotificationDisplay.razor",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp6\\BlazorApp6\\Components\\Pages\\NotificationDisplay.razor",
+              "RelativeToolTip": "BlazorApp6\\Components\\Pages\\NotificationDisplay.razor",
+              "ViewState": "AgIAAAAAAAAAjEiH/lb4vxIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-03T18:47:30.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NotificationSettings.razor",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp6\\BlazorApp6\\Components\\Pages\\NotificationSettings.razor",
+              "RelativeDocumentMoniker": "BlazorApp6\\Components\\Pages\\NotificationSettings.razor",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp6\\BlazorApp6\\Components\\Pages\\NotificationSettings.razor",
+              "RelativeToolTip": "BlazorApp6\\Components\\Pages\\NotificationSettings.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-03T18:46:56.234Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

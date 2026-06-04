@@ -1,0 +1,23 @@
+﻿@using BlazorApp6
+@inject NotificationConfig Config
+
+<div class="settings-card-wrapper">
+    <div class="card-identity-tag">Settings</div>
+    <div class="panel-title-block">
+        <h2>Configuration</h2>
+        <p>Manage notification system behaviors globally.</p>
+    </div>
+    <div class="settings-action-form">
+        <div class="input-field-group">
+            <label>Default Number of Notifications</label>
+            <input type="number" min="1" max="5" @bind-value="Config.DefaultNumberOfNotifications" class="custom-input-box" />
+        </div>
+        <div class="input-field-group">
+            <label>Notification Display Style</label>
+            <select @bind="Config.NotificationStyle" class="custom-select-box">
+                <option value="Compact">Compact</option>
+                <option value="Detailed">Detailed</option>
+            </select>
+        </div>
+    </div>
+</div>

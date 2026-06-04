@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E11EE717-268E-4C67-B987-D5F39CB2921E}|BlazorApp5\\BlazorApp5.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp5\\blazorapp5\\components\\pages\\userprofile.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E11EE717-268E-4C67-B987-D5F39CB2921E}|BlazorApp5\\BlazorApp5.csproj|solutionrelative:blazorapp5\\components\\pages\\userprofile.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11EE717-268E-4C67-B987-D5F39CB2921E}|BlazorApp5\\BlazorApp5.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp5\\blazorapp5\\blazorapp5.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E11EE717-268E-4C67-B987-D5F39CB2921E}|BlazorApp5\\BlazorApp5.csproj|solutionrelative:blazorapp5\\blazorapp5.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11EE717-268E-4C67-B987-D5F39CB2921E}|BlazorApp5\\BlazorApp5.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp5\\blazorapp5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11EE717-268E-4C67-B987-D5F39CB2921E}|BlazorApp5\\BlazorApp5.csproj|solutionrelative:blazorapp5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11EE717-268E-4C67-B987-D5F39CB2921E}|BlazorApp5\\BlazorApp5.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp5\\blazorapp5\\service\\authenticationstateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11EE717-268E-4C67-B987-D5F39CB2921E}|BlazorApp5\\BlazorApp5.csproj|solutionrelative:blazorapp5\\service\\authenticationstateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11EE717-268E-4C67-B987-D5F39CB2921E}|BlazorApp5\\BlazorApp5.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp5\\blazorapp5\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E11EE717-268E-4C67-B987-D5F39CB2921E}|BlazorApp5\\BlazorApp5.csproj|solutionrelative:blazorapp5\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11EE717-268E-4C67-B987-D5F39CB2921E}|BlazorApp5\\BlazorApp5.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp5\\blazorapp5\\components\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E11EE717-268E-4C67-B987-D5F39CB2921E}|BlazorApp5\\BlazorApp5.csproj|solutionrelative:blazorapp5\\components\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp5\\BlazorApp5\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "BlazorApp5\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp5\\BlazorApp5\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "BlazorApp5\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAHkAAAAQAhj2VPYtwJEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-03T18:31:14.19Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp5\\BlazorApp5\\Program.cs",
+              "RelativeDocumentMoniker": "BlazorApp5\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp5\\BlazorApp5\\Program.cs",
+              "RelativeToolTip": "BlazorApp5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:37:56.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthenticationStateService.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp5\\BlazorApp5\\Service\\AuthenticationStateService.cs",
+              "RelativeDocumentMoniker": "BlazorApp5\\Service\\AuthenticationStateService.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp5\\BlazorApp5\\Service\\AuthenticationStateService.cs",
+              "RelativeToolTip": "BlazorApp5\\Service\\AuthenticationStateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T18:27:07.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BlazorApp5.csproj",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp5\\BlazorApp5\\BlazorApp5.csproj",
+              "RelativeDocumentMoniker": "BlazorApp5\\BlazorApp5.csproj",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp5\\BlazorApp5\\BlazorApp5.csproj",
+              "RelativeToolTip": "BlazorApp5\\BlazorApp5.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-03T18:25:19.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserProfile.razor",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp5\\BlazorApp5\\Components\\Pages\\UserProfile.razor",
+              "RelativeDocumentMoniker": "BlazorApp5\\Components\\Pages\\UserProfile.razor",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp5\\BlazorApp5\\Components\\Pages\\UserProfile.razor",
+              "RelativeToolTip": "BlazorApp5\\Components\\Pages\\UserProfile.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-03T18:24:53.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.razor",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp5\\BlazorApp5\\Components\\Pages\\Login.razor",
+              "RelativeDocumentMoniker": "BlazorApp5\\Components\\Pages\\Login.razor",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp5\\BlazorApp5\\Components\\Pages\\Login.razor",
+              "RelativeToolTip": "BlazorApp5\\Components\\Pages\\Login.razor",
+              "ViewState": "AgIAAPIAAAAAAAAAAAAuwDsBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-03T18:24:10.554Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

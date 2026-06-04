@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2EEC53E9-3B87-419E-9D32-BF1CEEC5CD15}|BlazorApp12\\BlazorApp8.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp12\\blazorapp12\\blazorapp8.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2EEC53E9-3B87-419E-9D32-BF1CEEC5CD15}|BlazorApp12\\BlazorApp8.csproj|solutionrelative:blazorapp12\\blazorapp8.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/TodoDb/True/SqlTable/dbo.TodoTasks.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EEC53E9-3B87-419E-9D32-BF1CEEC5CD15}|BlazorApp12\\BlazorApp8.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp12\\blazorapp12\\components\\pages\\todo.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2EEC53E9-3B87-419E-9D32-BF1CEEC5CD15}|BlazorApp12\\BlazorApp8.csproj|solutionrelative:blazorapp12\\components\\pages\\todo.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EEC53E9-3B87-419E-9D32-BF1CEEC5CD15}|BlazorApp12\\BlazorApp8.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp12\\blazorapp12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EEC53E9-3B87-419E-9D32-BF1CEEC5CD15}|BlazorApp12\\BlazorApp8.csproj|solutionrelative:blazorapp12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EEC53E9-3B87-419E-9D32-BF1CEEC5CD15}|BlazorApp12\\BlazorApp8.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp12\\blazorapp12\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2EEC53E9-3B87-419E-9D32-BF1CEEC5CD15}|BlazorApp12\\BlazorApp8.csproj|solutionrelative:blazorapp12\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EEC53E9-3B87-419E-9D32-BF1CEEC5CD15}|BlazorApp12\\BlazorApp8.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp12\\blazorapp12\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EEC53E9-3B87-419E-9D32-BF1CEEC5CD15}|BlazorApp12\\BlazorApp8.csproj|solutionrelative:blazorapp12\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EEC53E9-3B87-419E-9D32-BF1CEEC5CD15}|BlazorApp12\\BlazorApp8.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp12\\blazorapp12\\models\\todotask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EEC53E9-3B87-419E-9D32-BF1CEEC5CD15}|BlazorApp12\\BlazorApp8.csproj|solutionrelative:blazorapp12\\models\\todotask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EEC53E9-3B87-419E-9D32-BF1CEEC5CD15}|BlazorApp12\\BlazorApp8.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp12\\blazorapp12\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2EEC53E9-3B87-419E-9D32-BF1CEEC5CD15}|BlazorApp12\\BlazorApp8.csproj|solutionrelative:blazorapp12\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EEC53E9-3B87-419E-9D32-BF1CEEC5CD15}|BlazorApp12\\BlazorApp8.csproj|c:\\users\\hp\\onedrive\\desktop\\blazorapps\\blazorapp12\\blazorapp12\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2EEC53E9-3B87-419E-9D32-BF1CEEC5CD15}|BlazorApp12\\BlazorApp8.csproj|solutionrelative:blazorapp12\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dbo.TodoTasks [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/TodoDb/True/SqlTable/dbo.TodoTasks.sql",
+              "ToolTip": "dbo.TodoTasks [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-04T13:26:30.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp12\\BlazorApp12\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "BlazorApp12\\Components\\_Imports.razor",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp12\\BlazorApp12\\Components\\_Imports.razor",
+              "RelativeToolTip": "BlazorApp12\\Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T06:07:15.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp12\\BlazorApp12\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "BlazorApp12\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp12\\BlazorApp12\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "BlazorApp12\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:06:10.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp12\\BlazorApp12\\Program.cs",
+              "RelativeDocumentMoniker": "BlazorApp12\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp12\\BlazorApp12\\Program.cs",
+              "RelativeToolTip": "BlazorApp12\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:03:21.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TodoTask.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp12\\BlazorApp12\\Models\\TodoTask.cs",
+              "RelativeDocumentMoniker": "BlazorApp12\\Models\\TodoTask.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp12\\BlazorApp12\\Models\\TodoTask.cs",
+              "RelativeToolTip": "BlazorApp12\\Models\\TodoTask.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:02:51.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BlazorApp8.csproj",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp12\\BlazorApp12\\BlazorApp8.csproj",
+              "RelativeDocumentMoniker": "BlazorApp12\\BlazorApp8.csproj",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp12\\BlazorApp12\\BlazorApp8.csproj",
+              "RelativeToolTip": "BlazorApp12\\BlazorApp8.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-04T06:02:22.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp12\\BlazorApp12\\appsettings.json",
+              "RelativeDocumentMoniker": "BlazorApp12\\appsettings.json",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp12\\BlazorApp12\\appsettings.json",
+              "RelativeToolTip": "BlazorApp12\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-04T06:01:54.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp12\\BlazorApp12\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "BlazorApp12\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp12\\BlazorApp12\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "BlazorApp12\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:56:01.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ToDo.razor",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp12\\BlazorApp12\\Components\\Pages\\ToDo.razor",
+              "RelativeDocumentMoniker": "BlazorApp12\\Components\\Pages\\ToDo.razor",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\BlazorApps\\BlazorApp12\\BlazorApp12\\Components\\Pages\\ToDo.razor",
+              "RelativeToolTip": "BlazorApp12\\Components\\Pages\\ToDo.razor",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAowHAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:55:51.297Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

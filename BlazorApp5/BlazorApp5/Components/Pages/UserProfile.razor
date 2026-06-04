@@ -1,0 +1,145 @@
+﻿@page "/user-profile"
+@inject AuthenticationStateService AuthState
+@implements IDisposable
+@rendermode InteractiveServer
+
+<PageTitle>User Profile Dashboard</PageTitle>
+
+<div class="profile-container">
+    <div class="profile-card">
+        @if (AuthState.IsAuthenticated)
+        {
+            <div class="profile-display authenticated animate-fade-in">
+                <div class="avatar-circle">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </div>
+                <h2>Welcome Back!</h2>
+                <p class="profile-desc">Identity verified successfully. You have unlocked complete root dashboard privileges.</p>
+                <div class="access-banner">
+                    <span class="sparkle">✦</span> Verified Secure Session
+                </div>
+            </div>
+        }
+        else
+        {
+            <div class="profile-display locked animate-fade-in">
+                <div class="avatar-circle locked-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                </div>
+                <h2>Access Restricted</h2>
+                <p class="profile-desc">No active session found. Please initialize authorization through the Authentication Control interface.</p>
+                <a href="/login-panel" class="redirect-link">Open Secure Login →</a>
+            </div>
+        }
+    </div>
+</div>
+
+<style>
+    .profile-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 42vh;
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+        background: linear-gradient(135deg, #090d16 0%, #111827 50%, #1f2937 100%);
+        border-radius: 20px;
+        padding: 40px 24px;
+        box-sizing: border-box;
+        box-shadow: inset 0 0 80px rgba(0, 0, 0, 0.4);
+    }
+
+    .profile-card {
+        background: #ffffff;
+        padding: 40px;
+        border-radius: 24px;
+        box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.7);
+        max-width: 440px;
+        width: 100%;
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        text-align: center;
+    }
+
+    .profile-display {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .avatar-circle {
+        width: 74px;
+        height: 74px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #dbeafe 0%, #eff6ff 100%);
+        color: #2563eb;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 22px;
+        box-shadow: 0 4px 10px rgba(37, 99, 235, 0.1);
+    }
+
+        .avatar-circle.locked-icon {
+            background: linear-gradient(135deg, #ffe4e6 0%, #fff1f2 100%);
+            color: #e11d48;
+            box-shadow: 0 4px 10px rgba(225, 29, 72, 0.1);
+        }
+
+    .profile-card h2 {
+        margin: 0 0 10px 0;
+        color: #111827;
+        font-size: 1.6rem;
+        font-weight: 800;
+        letter-spacing: -0.5px;
+    }
+
+    .profile-desc {
+        color: #6b7280;
+        font-size: 0.95rem;
+        line-height: 1.5;
+        margin: 0 0 26px 0;
+    }
+
+    .access-banner {
+        background-color: #ecfdf4;
+        color: #047857;
+        font-weight: 700;
+        font-size: 0.85rem;
+        padding: 10px 24px;
+        border-radius: 12px;
+        border: 1px solid #a7f3d0;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .sparkle {
+        color: #10b981;
+    }
+
+    .redirect-link {
+        color: #2563eb;
+        font-weight: 700;
+        text-decoration: none;
+        font-size: 0.95rem;
+        transition: all 0.2s;
+        border-bottom: 2px solid transparent;
+        padding-bottom: 2px;
+    }
+
+        .redirect-link:hover {
+            color: #1d4ed8;
+            border-color: #1d4ed8;
+        }
+</style>
+
+@code {
+    protected override void OnInitialized()
+    {
+        AuthState.OnStateChange += StateHasChanged;
+    }
+
+    public void Dispose()
+    {
+        AuthState.OnStateChange -= StateHasChanged;
+    }
+}

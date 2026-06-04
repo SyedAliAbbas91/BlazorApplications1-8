@@ -1,0 +1,208 @@
+﻿@page "/counter"
+@rendermode InteractiveServer
+
+<PageTitle>Counter Manager - Premium Slate UI</PageTitle>
+
+<div class="counter-container">
+    <div class="counter-card">
+        <div class="counter-header">
+            <h2>Counter Manager</h2>
+            <p class="counter-subtitle">Track clicks and adjust values manually.</p>
+        </div>
+
+        <div class="counter-display animate-fade-in">
+            <span class="count-number">@clickCount</span>
+            <span class="count-label">Current Count</span>
+        </div>
+
+        <div class="action-section">
+            <button class="btn-increment" @onclick="IncrementCount">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                Click to Increment
+            </button>
+
+            <div class="input-group">
+                <label for="manualInput">Manually Adjust Count:</label>
+                <input id="manualInput"
+                       type="number"
+                       @bind="clickCount"
+                       @bind:event="oninput"
+                       class="counter-input" />
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    :root {
+        --primary-theme: #0284c7;
+        --primary-hover: #0369a1;
+        --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+        --card-bg: #ffffff;
+        --text-main: #0f172a;
+        --text-muted: #64748b;
+        --border: #e2e8f0;
+    }
+
+    .counter-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 85vh;
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+        background: var(--bg-gradient);
+        border-radius: 20px;
+        padding: 40px 24px;
+        box-sizing: border-box;
+        box-shadow: inset 0 0 80px rgba(0, 0, 0, 0.3);
+    }
+
+    .counter-card {
+        background: var(--card-bg);
+        padding: 40px;
+        border-radius: 24px;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        max-width: 440px;
+        width: 100%;
+        border: 1px solid rgba(255, 255, 255, 0.7);
+    }
+
+    .counter-header {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .counter-card h2 {
+        margin: 0 0 6px 0;
+        color: var(--text-main);
+        font-size: 1.6rem;
+        font-weight: 700;
+        letter-spacing: -0.5px;
+    }
+
+    .counter-subtitle {
+        color: var(--text-muted);
+        font-size: 0.95rem;
+        margin: 0;
+    }
+
+    .counter-display {
+        background: #f8fafc;
+        border: 2px solid var(--border);
+        border-radius: 16px;
+        padding: 24px;
+        text-align: center;
+        margin-bottom: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .count-number {
+        font-size: 3.5rem;
+        font-weight: 800;
+        color: var(--primary-theme);
+        line-height: 1;
+        margin-bottom: 4px;
+    }
+
+    .count-label {
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .action-section {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .btn-increment {
+        background: var(--primary-theme);
+        color: white;
+        border: none;
+        padding: 14px;
+        font-weight: 600;
+        font-size: 1rem;
+        border-radius: 12px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        transition: all 0.2s ease;
+        box-shadow: 0 4px 14px rgba(2, 132, 199, 0.3);
+    }
+
+        .btn-increment:hover {
+            background: var(--primary-hover);
+            transform: translateY(-1px);
+            box-shadow: 0 6px 20px rgba(2, 132, 199, 0.4);
+        }
+
+        .btn-increment:active {
+            transform: translateY(0);
+        }
+
+    .input-group {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+        .input-group label {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+    .counter-input {
+        width: 100%;
+        padding: 12px 16px;
+        border: 2px solid var(--border);
+        border-radius: 12px;
+        font-size: 1rem;
+        color: var(--text-main);
+        outline: none;
+        box-sizing: border-box;
+        transition: all 0.2s ease;
+        background: #f8fafc;
+        text-align: center;
+        font-weight: 600;
+    }
+
+        .counter-input:focus {
+            background: #fff;
+            border-color: var(--primary-theme);
+            box-shadow: 0 0 0 4px rgba(2, 132, 199, 0.15);
+        }
+
+    .animate-fade-in {
+        animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @@keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(4px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+
+@code {
+    private int clickCount = 0;
+
+    private void IncrementCount()
+    {
+        clickCount++;
+    }
+}

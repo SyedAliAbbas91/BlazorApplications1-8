@@ -1,0 +1,185 @@
+﻿@page "/"
+@rendermode InteractiveServer
+
+<PageTitle>Application 05 - State Management</PageTitle>
+
+<div class="app-main-wrapper">
+    <div class="app-layout-grid">
+        <Login />
+        <UserProfile />
+    </div>
+</div>
+
+<style>
+    :root {
+        --body-bg: #f4f6f9;
+        --panel-bg: #ffffff;
+        --panel-border: #e2e8f0;
+        --text-main: #1e293b;
+        --text-muted: #64748b;
+        --primary-blue: #3b82f6;
+        --primary-hover: #1d4ed8;
+        --danger-rose: #f43f5e;
+        --danger-hover: #e11d48;
+    }
+
+    .app-main-wrapper {
+        min-height: 80vh;
+        background-color: var(--body-bg);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 30px 15px;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    .app-layout-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 20px;
+        max-width: 800px;
+        width: 100%;
+    }
+
+    .auth-card, .profile-card {
+        background: var(--panel-bg);
+        border: 1px solid var(--panel-border);
+        padding: 30px 24px;
+        border-radius: 12px;
+        text-align: center;
+        color: var(--text-main);
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        box-sizing: border-box;
+        min-height: 320px;
+    }
+
+    .badge, .card-tag {
+        position: absolute;
+        top: 14px;
+        right: 14px;
+        background: #f0fdf4;
+        border: 1px solid #bbf7d0;
+        padding: 4px 8px;
+        font-size: 0.7rem;
+        font-weight: 700;
+        border-radius: 4px;
+        color: #16a34a;
+        text-transform: uppercase;
+    }
+
+    .auth-header h2, .profile-card h2 {
+        font-size: 1.35rem;
+        font-weight: 700;
+        margin: 10px 0 6px 0;
+        color: var(--text-main);
+    }
+
+    .auth-header p, .profile-view p {
+        font-size: 0.9rem;
+        color: var(--text-muted);
+        line-height: 1.4;
+        margin: 0 0 20px 0;
+    }
+
+    .status-box {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px;
+        font-size: 0.9rem;
+        font-weight: 700;
+        border-radius: 8px;
+        margin-bottom: 20px;
+        border: 1px solid transparent;
+        width: 100%;
+        justify-content: center;
+        box-sizing: border-box;
+    }
+
+        .status-box.logged-in {
+            background: #f0fdf4;
+            color: #16a34a;
+            border-color: #bbf7d0;
+        }
+
+        .status-box.logged-out {
+            background: #fff5f5;
+            color: #e11d48;
+            border-color: #ffe4e6;
+        }
+
+    .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: currentColor;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 11px 20px;
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        border: none;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        color: white;
+        transition: background-color 0.15s ease;
+    }
+
+    .btn-login {
+        background: var(--primary-blue);
+    }
+
+        .btn-login:hover {
+            background: var(--primary-hover);
+        }
+
+    .btn-logout {
+        background: var(--danger-rose);
+    }
+
+        .btn-logout:hover {
+            background: var(--danger-hover);
+        }
+
+    .avatar {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+
+        .avatar.open {
+            background: #eff6ff;
+            color: var(--primary-blue);
+            border: 1px solid #bfdbfe;
+        }
+
+        .avatar.locked {
+            background: #fff5f5;
+            color: var(--danger-rose);
+            border: 1px solid #ffe4e6;
+        }
+
+    .dynamic-fade {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+</style>

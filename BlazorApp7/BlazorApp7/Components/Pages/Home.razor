@@ -1,0 +1,121 @@
+﻿@page "/"
+@rendermode InteractiveServer
+@inject IJSRuntime JSRuntime
+
+<PageTitle>Application 07 - Premium Quantum Workspace</PageTitle>
+
+<div class="quantum-viewport @(isDarkMode ? "cyber-dark" : "lumina-light")">
+
+    <div class="glass-navbar">
+        <div class="nav-brand">
+            <span class="brand-glow-dot"></span>
+            <span class="brand-text">QUANTUM.IO</span>
+            <span class="brand-version">v7.2</span>
+        </div>
+
+        <button class="glass-theme-toggle" @onclick="ToggleTheme">
+            <div class="toggle-icon-container">
+                @if (isDarkMode)
+                {
+                    <svg class="sun-svg animate-spin" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <span class="toggle-label">Activate Light Grid</span>
+                }
+                else
+                {
+                    <svg class="moon-svg animate-bounce" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    <span class="toggle-label">Initialize Dark Protocol</span>
+                }
+            </div>
+            <div class="toggle-status-pill">@(isDarkMode ? "DARK" : "LIGHT")</div>
+        </button>
+    </div>
+
+    <div class="main-content-stage">
+
+        <div class="ambient-glow-orb orb-1"></div>
+        <div class="ambient-glow-orb orb-2"></div>
+
+        <div class="master-cyber-card">
+
+            <div class="card-banner-deco">
+                <span class="banner-tag">SECURE PERSISTENCE NODE</span>
+                <span class="banner-status-pulse"></span>
+            </div>
+
+            <div class="workspace-identity-block">
+                <h1>Theme Workspace Control</h1>
+                <p>Seamlessly synchronizing high-fidelity layout states directly into browser local data matrices.</p>
+            </div>
+
+            <div class="metrics-dashboard-grid">
+                <div class="metric-cell">
+                    <span class="metric-value">07</span>
+                    <span class="metric-title">App Segment</span>
+                </div>
+                <div class="metric-cell">
+                    <span class="metric-value">C#</span>
+                    <span class="metric-title">State Engine</span>
+                </div>
+                <div class="metric-cell">
+                    <span class="metric-value">100%</span>
+                    <span class="metric-title">Data Survival</span>
+                </div>
+            </div>
+
+            <div class="cyber-features-stack">
+                <div class="feature-glass-row">
+                    <div class="feature-badge-icon accent-purple">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                    </div>
+                    <div class="feature-info-content">
+                        <h3>Persistent Local Cache</h3>
+                        <p>Theme indexes bypass server pipelines, embedding parameters securely inside internal sandboxes.</p>
+                    </div>
+                </div>
+
+                <div class="feature-glass-row">
+                    <div class="feature-badge-icon accent-cyan">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2, 2 7, 12 12, 22 7, 12 2"></polygon>
+                            <polyline points="2 17, 12 22, 22 17"></polyline>
+                            <polyline points="2 12, 12 17, 22 12"></polyline>
+                        </svg>
+                    </div>
+                    <div class="feature-info-content">
+                        <h3>Dynamic CSS Tokens</h3>
+                        <p>Encapsulated variables swap layout layers instantly without a millisecond of layout shift.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-footer-stamp">
+                <span>SYSTEM OPERATIONAL</span>
+                <span>SECURE CACHE ACTIVE</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    private bool isDarkMode = false;
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (firstRender)
+        {
+            var savedTheme = await JSRuntime.InvokeAsync<string>("localStorage.getItem", "app_selected_theme");
+            if (savedTheme == "dark")
+            {
+                isDarkMode = true;
+                StateHasChanged();
+            }
+        }
+    }
+
+    private async Task ToggleTheme()
+    {
+        isDarkMode = !isDarkMode;
+        string themeValue = isDarkMode ? "dark" : "light";
+        await JSRuntime.InvokeVoidAsync("localStorage.setItem", "app_selected_theme", themeValue);
+    }
+}

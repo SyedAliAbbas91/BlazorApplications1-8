@@ -1,0 +1,222 @@
+﻿@page "/"
+@rendermode InteractiveServer
+
+<PageTitle>Application 06 - Configuration Hub</PageTitle>
+
+<div class="central-viewport-container">
+    <div class="responsive-hub-grid">
+        <NotificationSettings />
+        <NotificationDisplay />
+    </div>
+</div>
+
+<style>
+    :root {
+        --canvas-background: #f1f5f9;
+        --surface-background: #ffffff;
+        --border-color-light: #e2e8f0;
+        --border-color-focus: #3b82f6;
+        --font-color-heading: #0f172a;
+        --font-color-body: #475569;
+        --font-color-subtle: #94a3b8;
+        --action-color-primary: #2563eb;
+        --action-color-hover: #1d4ed8;
+        --badge-bg: #f8fafc;
+        --badge-txt: #64748b;
+        --badge-border: #cbd5e1;
+    }
+
+    .central-viewport-container {
+        min-height: 85vh;
+        background-color: var(--canvas-background);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 32px;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    .responsive-hub-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+        gap: 24px;
+        max-width: 860px;
+        width: 100%;
+        align-items: start;
+    }
+
+    .settings-card-wrapper, .display-card-wrapper {
+        background: var(--surface-background);
+        border: 1px solid var(--border-color-light);
+        padding: 32px 28px;
+        border-radius: 12px;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+        position: relative;
+        box-sizing: border-box;
+        min-height: 380px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card-identity-tag {
+        position: absolute;
+        top: 14px;
+        right: 14px;
+        background: var(--badge-bg);
+        border: 1px solid var(--badge-border);
+        padding: 4px 10px;
+        font-size: 0.7rem;
+        font-weight: 700;
+        border-radius: 6px;
+        color: var(--badge-txt);
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    .panel-title-block {
+        margin-bottom: 24px;
+    }
+
+        .panel-title-block h2 {
+            font-size: 1.35rem;
+            font-weight: 750;
+            color: var(--font-color-heading);
+            margin: 8px 0 4px 0;
+            letter-spacing: -0.3px;
+        }
+
+        .panel-title-block p {
+            font-size: 0.85rem;
+            color: var(--font-color-body);
+            margin: 0;
+            font-weight: 500;
+            line-height: 1.4;
+        }
+
+    .settings-action-form {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        width: 100%;
+    }
+
+    .input-field-group {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+
+        .input-field-group label {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--font-color-heading);
+        }
+
+    .custom-input-box, .custom-select-box {
+        width: 100%;
+        padding: 10px 12px;
+        border-radius: 6px;
+        border: 1px solid var(--border-color-light);
+        font-size: 0.9rem;
+        color: var(--font-color-heading);
+        background-color: #ffffff;
+        box-sizing: border-box;
+        outline: none;
+        font-weight: 600;
+        transition: border-color 0.15s ease;
+    }
+
+        .custom-input-box:focus, .custom-select-box:focus {
+            border-color: var(--border-color-focus);
+        }
+
+    .notification-stream-area {
+        flex-grow: 1;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .notification-list-layout {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .notification-row-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 10px 12px;
+        background: #f8fafc;
+        border-radius: 6px;
+        border-left: 3px solid var(--border-color-focus);
+        box-sizing: border-box;
+    }
+
+    .indicator-dot {
+        width: 6px;
+        height: 6px;
+        background-color: var(--border-color-focus);
+        border-radius: 50%;
+        margin-top: 6px;
+        flex-shrink: 0;
+    }
+
+    .notification-row-body {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+    }
+
+    .notification-main-text {
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: var(--font-color-heading);
+        margin: 0;
+        line-height: 1.4;
+    }
+
+    .notification-time {
+        font-size: 0.7rem;
+        color: var(--font-color-subtle);
+        font-weight: 500;
+    }
+
+    .compact .notification-row-item {
+        padding: 6px 10px;
+    }
+
+    .compact .indicator-dot {
+        margin-top: 5px;
+    }
+
+    .stream-loader, .stream-empty {
+        font-size: 0.85rem;
+        color: var(--font-color-body);
+        font-weight: 600;
+    }
+
+    .action-trigger-panel {
+        width: 100%;
+        margin-top: auto;
+    }
+
+    .trigger-btn {
+        width: 100%;
+        padding: 12px;
+        border-radius: 6px;
+        font-weight: 700;
+        font-size: 0.9rem;
+        border: none;
+        cursor: pointer;
+        color: #ffffff;
+        background-color: var(--action-color-primary);
+        transition: background-color 0.15s ease;
+    }
+
+        .trigger-btn:hover {
+            background-color: var(--action-color-hover);
+        }
+</style>

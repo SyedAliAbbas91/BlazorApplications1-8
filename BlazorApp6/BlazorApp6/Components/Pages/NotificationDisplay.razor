@@ -1,0 +1,56 @@
+﻿@using BlazorApp6
+@inject NotificationService NotifyService
+@inject NotificationConfig Config
+
+<div class="display-card-wrapper">
+    <div class="card-identity-tag">Live Feed</div>
+    <div class="panel-title-block">
+        <h2>Notification Center</h2>
+        <p>Monitors background infrastructure event streams.</p>
+    </div>
+    <div class="notification-stream-area">
+        @if (notifications == null)
+        {
+            <div class="stream-loader">Syncing stream...</div>
+        }
+        else if (notifications.Count == 0)
+        {
+            <div class="stream-empty">No logged logs discovered.</div>
+        }
+        else
+        {
+            <div class="notification-list-layout @(NotifyService.GetCurrentStyle().ToLower())">
+                @foreach (var note in notifications)
+                {
+                    <div class="notification-row-item">
+                        <span class="indicator-dot"></span>
+                        <div class="notification-row-body">
+                            <p class="notification-main-text">@note</p>
+                            @if (NotifyService.GetCurrentStyle() == "Detailed")
+                            {
+                                <span class="notification-time">Timestamp: @DateTime.Now.ToString("hh:mm:ss tt")</span>
+                            }
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+    </div>
+    <div class="action-trigger-panel">
+        <button class="trigger-btn" @onclick="RefreshFeed">Fetch Stream Feed</button>
+    </div>
+</div>
+
+@code {
+    private List<string> notifications = new List<string>();
+
+    protected override async Task OnInitializedAsync()
+    {
+        await RefreshFeed();
+    }
+
+    private async Task RefreshFeed()
+    {
+        notifications = await NotifyService.GetNotificationsAsync();
+    }
+}
